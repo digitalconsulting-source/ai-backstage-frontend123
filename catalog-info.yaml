@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: "ABC-Test Demo"
+  annotations:
+    # github.com/project-slug: digitalconsulting-source/ai-backstage-frontend123
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - ai
+    - frontend
+    - streamlit
+spec:
+  type: website
+  lifecycle: experimental
+  owner: "user:default/anishtejwani"
